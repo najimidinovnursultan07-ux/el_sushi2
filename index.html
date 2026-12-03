@@ -408,7 +408,7 @@
                         class="bg-slate-900/90 border border-slate-800 rounded-xl p-3 text-xs text-slate-300 space-y-1">
                         <p class="font-semibold text-amber-400">Если ваше заказ выше тысячи сом Доставка бесплатно:</p>
                         <p>В Кара-Балта и Панфиловка и Каинды Каптал Арык В Новопавловка Военно антоновка Ала тоо алтын
-                            ордо Кожомкул Авторынок на пиццу и суши.</p>
+                            ордо Кожомкул Авторынок Заря на пиццу и суши.</p>
                         <p class="font-semibold text-amber-400 mt-2">Если ваше заказ выше тысячи сом за доставку 50сом:
                         </p>
                         <p>Новониколаевка Алексеевка Вознесеновка жайылма Орто арык</p>
@@ -685,6 +685,7 @@
 
         const products = [
             // Комбо
+            { id: 507, name_kg: "Жаңы жылдык Комбо", name_ru: "Новогодний Комбо", category: "комбо", price: 1999, pieces_kg: "50 даана суши", pieces_ru: "50 шт. суши", desc_kg: "Пепперони пиццасы 40 см, Тауук менен запечёный, Краб менен запечёный, Жареный Цезарь, Жареный Калифорния, Бадыраң менен мини, Наггетс 10 даана, Фри стандарт, Компот 1 л", desc_ru: "Пицца Пепперони 40 см, Запечённый с курицей, Запечённый с крабом, Жареный Цезарь, Жареный Калифорния, Мини с огурцом, Наггетсы 10 шт., Фри стандарт, Компот 1 л", image: "img комбо/комбо7.jpeg" },
             { id: 501, name_kg: "Комбо 1550 №1", name_ru: "Комбо 1550 №1", category: "комбо", price: 1550, pieces_kg: "топтом", pieces_ru: "набор", desc_kg: "", desc_ru: "", image: "img комбо/комбо1.jpeg" },
             { id: 502, name_kg: "Комбо 1550 №2", name_ru: "Комбо 1550 №2", category: "комбо", price: 1550, pieces_kg: "топтом", pieces_ru: "набор", desc_kg: "", desc_ru: "", image: "img комбо/комбо2.jpeg" },
             { id: 503, name_kg: "Комбо №3 (Хит Фастфуд)", name_ru: "Комбо №3 (Хит Фастфуд)", category: "комбо", price: 1250, pieces_kg: "топтом", pieces_ru: "набор", desc_kg: "", desc_ru: "", image: "img комбо/комбо3.jpeg" },
@@ -1148,6 +1149,8 @@
                     name_ru: "Панфиловский филиал",
                     address_kg: "Каиндийский остановка позади",
                     address_ru: "Каиндийский остановка позади",
+                    delivery_kg: "1000 сомдон жогору буйрутмаларга пицца жана сушиге жеткирүү акысыз: Кара-Балта, Панфиловка, Каинды, Каптал-Арык",
+                    delivery_ru: "У нас выше тысячи сом доставка бесплатно в Кара-Балта, Панфиловка, Каинды, Каптал-Арык на пиццу и суши",
                     phone: "+996 554 46 96 92",
                     image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&h=400&fit=crop"
                 },
@@ -1156,6 +1159,8 @@
                     name_ru: "Кара-Балтинский филиал",
                     address_kg: "улица Кожомбердиева Крылова 122/2",
                     address_ru: "улица Кожомбердиева Крылова 122/2",
+                    delivery_kg: "1000 сомдон жогору буйрутмаларга пицца жана сушиге жеткирүү акысыз: Кара-Балта, Панфиловка, Каинды, Каптал-Арык",
+                    delivery_ru: "У нас выше тысячи сом доставка бесплатно в Кара-Балта, Панфиловка, Каинды, Каптал-Арык на пиццу и суши",
                     phone: "+996 554 46 96 92",
                     image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop"
                 },
@@ -1164,6 +1169,8 @@
                     name_ru: "Новопавловский филиал",
                     address_kg: "улица Фрунзе 281",
                     address_ru: "улица Фрунзе 281",
+                    delivery_kg: "1000 сомдон жогору буйрутмаларга пицца жана сушиге жеткирүү акысыз: Новопавловка, Военно-Антоновка, Ала-Тоо, Алтын-Ордо, Кожомкул, Авторынок, Заря",
+                    delivery_ru: "У нас выше тысячи сом доставка бесплатно в Новопавловка, Военно-Антоновка, Ала-Тоо, Алтын-Ордо, Кожомкул, Авторынок, Заря на пиццу и суши",
                     phone: "+996 554 46 96 92",
                     image: "https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&h=400&fit=crop"
                 }
@@ -1184,6 +1191,7 @@
                             <h3 class="text-xl font-extrabold text-white">${name}</h3>
                             <p class="text-sm text-slate-400 flex items-center gap-2"><i class="fa-solid fa-location-dot text-brand-500"></i> ${address}</p>
                             <p class="text-sm text-slate-400 flex items-center gap-2"><i class="fa-solid fa-phone text-brand-500"></i> ${b.phone}</p>
+                            <p class="text-sm font-semibold text-amber-400 flex items-start gap-2 bg-amber-400/10 border border-amber-400/20 rounded-xl p-3"><i class="fa-solid fa-truck-fast mt-0.5"></i> <span>${currentLang === 'kg' ? b.delivery_kg : b.delivery_ru}</span></p>
                         </div>
                         <button onclick="selectBranch('${name}')" class="w-full bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold py-3 rounded-2xl transition text-center text-sm">
                             ${currentLang === 'kg' ? 'Ушул филиалды тандоо' : 'Выбрать этот филиал'}
